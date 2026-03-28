@@ -1,17 +1,19 @@
 <script setup lang="ts">
-import { onMounted, onUnmounted } from "vue";
+import { ref, onMounted, onUnmounted } from "vue";
 
 // import composable
 import { useSliderMenu } from "../composable/useSliderMenu";
+
+const scrollContainer = ref<HTMLElement | null>(null);
+
 const {
   categories,
   activeCategory,
-  scrollContainer,
   canScrollLeft,
   canScrollRight,
   checkScroll,
   scroll,
-} = useSliderMenu();
+} = useSliderMenu(scrollContainer);
 
 onMounted(() => {
   checkScroll();
