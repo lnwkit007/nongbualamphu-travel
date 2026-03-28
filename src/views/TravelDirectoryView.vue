@@ -38,15 +38,15 @@ import Footer from "../components/Footer.vue";
           </div>
 
           <div class="flex w-full items-end py-5 md:max-w-82 md:py-0">
-            <div
-              class="flex w-full items-center rounded-3xl border border-[#E5E7EB] px-3"
-            >
+            <div class="relative w-full">
               <input
                 type="text"
-                class="w-full py-3 text-sm placeholder:text-[#506B7F] focus:outline-none"
+                class="w-full rounded-3xl border border-[#E5E7EB] py-3 ps-3 pe-8 text-sm placeholder:text-[#506B7F] focus:outline-[#E5607F]"
                 placeholder="ค้นหาชื่อสถานที่"
               />
-              <i class="pi pi-search pl-1.5 text-[#062C49]"></i>
+              <div class="absolute inset-y-0 right-0 flex items-center pe-3">
+                <i class="pi pi-search pl-1.5 text-[#062C49]"></i>
+              </div>
             </div>
           </div>
         </div>
