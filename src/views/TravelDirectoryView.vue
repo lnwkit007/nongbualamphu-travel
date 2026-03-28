@@ -2,6 +2,7 @@
 // import components
 import Navbar from "../components/Navbar.vue";
 import Footer from "../components/Footer.vue";
+import SliderMenu from "../components/SliderMenu.vue";  
 </script>
 
 <template>
@@ -53,6 +54,7 @@ import Footer from "../components/Footer.vue";
 
         <div>
           <!-- content -->
+           <SliderMenu />
         </div>
       </div>
     </section>
