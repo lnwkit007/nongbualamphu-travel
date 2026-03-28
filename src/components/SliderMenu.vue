@@ -8,7 +8,7 @@ const scrollContainer = ref<HTMLElement | null>(null);
 
 const {
   categories,
-  activeCategory,
+  activeCategory,   
   canScrollLeft,
   canScrollRight,
   checkScroll,
