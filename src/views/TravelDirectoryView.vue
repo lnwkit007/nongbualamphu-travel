@@ -18,8 +18,42 @@ import Footer from "../components/Footer.vue";
           <p class="text-sm text-[#798097]">สถานที่เที่ยวหนองบัวลำภู</p>
         </div>
       </div>
-      <div class="min-h-screen">
-        
+
+      <div
+        class="mx-auto min-h-screen w-full px-4 pt-6 pb-11 md:px-8 lg:w-5xl xl:px-0"
+      >
+        <div
+          class="flex flex-col justify-between md:mb-11 md:flex-row md:gap-2"
+        >
+          <div>
+            <h1 class="mb-2 text-[26px] font-medium md:text-[34px]">
+              <span>สถานที่</span>
+              <span class="text-[#E5607F]">เที่ยวหนองบัวลำภู</span>
+            </h1>
+            <p class="w-full text-[#798097] md:max-w-125">
+              สัมผัสมนต์เสน่ห์กับหลากหลายที่เที่ยวหนองบัวลำภูที่ห้ามพลาด
+              ไม่ว่าจะเป็นวัดโบราณแหล่งเรียนรู้วัฒนธรรมล้านนา
+              หรือธรรมชาติอันร่มรื่น
+            </p>
+          </div>
+
+          <div class="flex w-full items-end py-5 md:max-w-82 md:py-0">
+            <div
+              class="flex w-full items-center rounded-3xl border border-[#E5E7EB] px-3"
+            >
+              <input
+                type="text"
+                class="w-full py-3 text-sm placeholder:text-[#506B7F] focus:outline-none"
+                placeholder="ค้นหาชื่อสถานที่"
+              />
+              <i class="pi pi-search pl-1.5 text-[#062C49]"></i>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <!-- content -->
+        </div>
       </div>
     </section>
 
