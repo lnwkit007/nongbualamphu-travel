@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted } from "vue";
+import { ref, onMounted, onUnmounted, onUpdated } from "vue";
 
 // import composable
 import { useSliderMenu } from "../composable/useSliderMenu";
@@ -8,7 +8,7 @@ const scrollContainer = ref<HTMLElement | null>(null);
 
 const {
   categories,
-  activeCategory,   
+  activeCategory,
   canScrollLeft,
   canScrollRight,
   checkScroll,
@@ -44,7 +44,7 @@ onUnmounted(() => {
       <button
         v-for="item in categories"
         :key="item.id"
-        @click="activeCategory = item.id"
+        @click="((activeCategory = item.id))"
         :class="[
           'transition-colos flex items-center gap-2 rounded-full border px-4 py-2 text-sm whitespace-nowrap',
           activeCategory === item.id

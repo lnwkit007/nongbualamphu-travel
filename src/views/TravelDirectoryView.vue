@@ -3,6 +3,8 @@
 import Navbar from "../components/Navbar.vue";
 import Footer from "../components/Footer.vue";
 import SliderMenu from "../components/SliderMenu.vue";
+
+import TravelData from "../assets/data/travel_data.json";
 </script>
 
 <template>
@@ -57,379 +59,36 @@ import SliderMenu from "../components/SliderMenu.vue";
           <div
             class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"
           >
-            <a href="/" class="relative h-62.5 rounded-lg">
+            <a
+              href="/"
+              v-for="item in TravelData"
+              :key="item.id"
+              class="relative h-62.5 rounded-lg"
+            >
               <img
-                src="https://travel-minio.lamphunpao.go.th/app-lpao-tourism-prod/small_180d6a0190d34fc1bf95428613b3e79e_2c65f98e78.webp"
-                alt=""
+                :src="item.images[0]"
+                :alt="item.name"
                 class="h-full w-full rounded-lg object-cover"
               />
 
               <div
                 class="absolute top-4 flex items-center gap-1 rounded-r-full bg-white py-1 pr-3 pl-2 text-[#072B49]"
               >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-store-icon lucide-store"
+                <span
+                  v-if="item.category.icon_url"
+                  v-html="item.category.icon_url"
                 >
-                  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
-                  <path
-                    d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
-                  />
-                  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
-                </svg>
-                <p class="text-xs">ร้านค้าและจุดบริการ</p>
+                </span>
+                <p class="text-xs">{{ item.category.label }}</p>
               </div>
 
               <div class="absolute bottom-0 z-2 p-4">
                 <p class="line-clamp-1 text-xl font-medium text-white">
-                  ห้างสรรพสินค้าแจ่มฟ้า ช็อปปิ้งมอลล์
+                  {{ item.name }}
                 </p>
-                <p class="line-clamp-1 text-base text-[#BFC2CD]">เมืองลำพูน</p>
-              </div>
-
-              <div
-                class="absolute bottom-0 h-[50%] w-full rounded-lg bg-linear-to-t from-black to-transparent"
-              ></div>
-            </a>
-
-            <a href="/" class="relative h-62.5 rounded-lg">
-              <img
-                src="https://travel-minio.lamphunpao.go.th/app-lpao-tourism-prod/small_180d6a0190d34fc1bf95428613b3e79e_2c65f98e78.webp"
-                alt=""
-                class="h-full w-full rounded-lg object-cover"
-              />
-
-              <div
-                class="absolute top-4 flex items-center gap-1 rounded-r-full bg-white py-1 pr-3 pl-2 text-[#072B49]"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-store-icon lucide-store"
-                >
-                  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
-                  <path
-                    d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
-                  />
-                  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
-                </svg>
-                <p class="text-xs">ร้านค้าและจุดบริการ</p>
-              </div>
-
-              <div class="absolute bottom-0 z-2 p-4">
-                <p class="line-clamp-1 text-xl font-medium text-white">
-                  ห้างสรรพสินค้าแจ่มฟ้า ช็อปปิ้งมอลล์
+                <p class="line-clamp-1 text-base text-[#BFC2CD]">
+                  {{ item.location.district }}
                 </p>
-                <p class="line-clamp-1 text-base text-[#BFC2CD]">เมืองลำพูน</p>
-              </div>
-
-              <div
-                class="absolute bottom-0 h-[50%] w-full rounded-lg bg-linear-to-t from-black to-transparent"
-              ></div>
-            </a>
-            <a href="/" class="relative h-62.5 rounded-lg">
-              <img
-                src="https://travel-minio.lamphunpao.go.th/app-lpao-tourism-prod/small_180d6a0190d34fc1bf95428613b3e79e_2c65f98e78.webp"
-                alt=""
-                class="h-full w-full rounded-lg object-cover"
-              />
-
-              <div
-                class="absolute top-4 flex items-center gap-1 rounded-r-full bg-white py-1 pr-3 pl-2 text-[#072B49]"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-store-icon lucide-store"
-                >
-                  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
-                  <path
-                    d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
-                  />
-                  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
-                </svg>
-                <p class="text-xs">ร้านค้าและจุดบริการ</p>
-              </div>
-
-              <div class="absolute bottom-0 z-2 p-4">
-                <p class="line-clamp-1 text-xl font-medium text-white">
-                  ห้างสรรพสินค้าแจ่มฟ้า ช็อปปิ้งมอลล์
-                </p>
-                <p class="line-clamp-1 text-base text-[#BFC2CD]">เมืองลำพูน</p>
-              </div>
-
-              <div
-                class="absolute bottom-0 h-[50%] w-full rounded-lg bg-linear-to-t from-black to-transparent"
-              ></div>
-            </a>
-            <a href="/" class="relative h-62.5 rounded-lg">
-              <img
-                src="https://travel-minio.lamphunpao.go.th/app-lpao-tourism-prod/small_180d6a0190d34fc1bf95428613b3e79e_2c65f98e78.webp"
-                alt=""
-                class="h-full w-full rounded-lg object-cover"
-              />
-
-              <div
-                class="absolute top-4 flex items-center gap-1 rounded-r-full bg-white py-1 pr-3 pl-2 text-[#072B49]"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-store-icon lucide-store"
-                >
-                  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
-                  <path
-                    d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
-                  />
-                  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
-                </svg>
-                <p class="text-xs">ร้านค้าและจุดบริการ</p>
-              </div>
-
-              <div class="absolute bottom-0 z-2 p-4">
-                <p class="line-clamp-1 text-xl font-medium text-white">
-                  ห้างสรรพสินค้าแจ่มฟ้า ช็อปปิ้งมอลล์
-                </p>
-                <p class="line-clamp-1 text-base text-[#BFC2CD]">เมืองลำพูน</p>
-              </div>
-
-              <div
-                class="absolute bottom-0 h-[50%] w-full rounded-lg bg-linear-to-t from-black to-transparent"
-              ></div>
-            </a>
-            <a href="/" class="relative h-62.5 rounded-lg">
-              <img
-                src="https://travel-minio.lamphunpao.go.th/app-lpao-tourism-prod/small_180d6a0190d34fc1bf95428613b3e79e_2c65f98e78.webp"
-                alt=""
-                class="h-full w-full rounded-lg object-cover"
-              />
-
-              <div
-                class="absolute top-4 flex items-center gap-1 rounded-r-full bg-white py-1 pr-3 pl-2 text-[#072B49]"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-store-icon lucide-store"
-                >
-                  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
-                  <path
-                    d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
-                  />
-                  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
-                </svg>
-                <p class="text-xs">ร้านค้าและจุดบริการ</p>
-              </div>
-
-              <div class="absolute bottom-0 z-2 p-4">
-                <p class="line-clamp-1 text-xl font-medium text-white">
-                  ห้างสรรพสินค้าแจ่มฟ้า ช็อปปิ้งมอลล์
-                </p>
-                <p class="line-clamp-1 text-base text-[#BFC2CD]">เมืองลำพูน</p>
-              </div>
-
-              <div
-                class="absolute bottom-0 h-[50%] w-full rounded-lg bg-linear-to-t from-black to-transparent"
-              ></div>
-            </a>
-            <a href="/" class="relative h-62.5 rounded-lg">
-              <img
-                src="https://travel-minio.lamphunpao.go.th/app-lpao-tourism-prod/small_180d6a0190d34fc1bf95428613b3e79e_2c65f98e78.webp"
-                alt=""
-                class="h-full w-full rounded-lg object-cover"
-              />
-
-              <div
-                class="absolute top-4 flex items-center gap-1 rounded-r-full bg-white py-1 pr-3 pl-2 text-[#072B49]"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-store-icon lucide-store"
-                >
-                  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
-                  <path
-                    d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
-                  />
-                  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
-                </svg>
-                <p class="text-xs">ร้านค้าและจุดบริการ</p>
-              </div>
-
-              <div class="absolute bottom-0 z-2 p-4">
-                <p class="line-clamp-1 text-xl font-medium text-white">
-                  ห้างสรรพสินค้าแจ่มฟ้า ช็อปปิ้งมอลล์
-                </p>
-                <p class="line-clamp-1 text-base text-[#BFC2CD]">เมืองลำพูน</p>
-              </div>
-
-              <div
-                class="absolute bottom-0 h-[50%] w-full rounded-lg bg-linear-to-t from-black to-transparent"
-              ></div>
-            </a>
-            <a href="/" class="relative h-62.5 rounded-lg">
-              <img
-                src="https://travel-minio.lamphunpao.go.th/app-lpao-tourism-prod/small_180d6a0190d34fc1bf95428613b3e79e_2c65f98e78.webp"
-                alt=""
-                class="h-full w-full rounded-lg object-cover"
-              />
-
-              <div
-                class="absolute top-4 flex items-center gap-1 rounded-r-full bg-white py-1 pr-3 pl-2 text-[#072B49]"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-store-icon lucide-store"
-                >
-                  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
-                  <path
-                    d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
-                  />
-                  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
-                </svg>
-                <p class="text-xs">ร้านค้าและจุดบริการ</p>
-              </div>
-
-              <div class="absolute bottom-0 z-2 p-4">
-                <p class="line-clamp-1 text-xl font-medium text-white">
-                  ห้างสรรพสินค้าแจ่มฟ้า ช็อปปิ้งมอลล์
-                </p>
-                <p class="line-clamp-1 text-base text-[#BFC2CD]">เมืองลำพูน</p>
-              </div>
-
-              <div
-                class="absolute bottom-0 h-[50%] w-full rounded-lg bg-linear-to-t from-black to-transparent"
-              ></div>
-            </a>
-            <a href="/" class="relative h-62.5 rounded-lg">
-              <img
-                src="https://travel-minio.lamphunpao.go.th/app-lpao-tourism-prod/small_180d6a0190d34fc1bf95428613b3e79e_2c65f98e78.webp"
-                alt=""
-                class="h-full w-full rounded-lg object-cover"
-              />
-
-              <div
-                class="absolute top-4 flex items-center gap-1 rounded-r-full bg-white py-1 pr-3 pl-2 text-[#072B49]"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-store-icon lucide-store"
-                >
-                  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
-                  <path
-                    d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
-                  />
-                  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
-                </svg>
-                <p class="text-xs">ร้านค้าและจุดบริการ</p>
-              </div>
-
-              <div class="absolute bottom-0 z-2 p-4">
-                <p class="line-clamp-1 text-xl font-medium text-white">
-                  ห้างสรรพสินค้าแจ่มฟ้า ช็อปปิ้งมอลล์
-                </p>
-                <p class="line-clamp-1 text-base text-[#BFC2CD]">เมืองลำพูน</p>
-              </div>
-
-              <div
-                class="absolute bottom-0 h-[50%] w-full rounded-lg bg-linear-to-t from-black to-transparent"
-              ></div>
-            </a>
-            <a href="/" class="relative h-62.5 rounded-lg">
-              <img
-                src="https://travel-minio.lamphunpao.go.th/app-lpao-tourism-prod/small_180d6a0190d34fc1bf95428613b3e79e_2c65f98e78.webp"
-                alt=""
-                class="h-full w-full rounded-lg object-cover"
-              />
-
-              <div
-                class="absolute top-4 flex items-center gap-1 rounded-r-full bg-white py-1 pr-3 pl-2 text-[#072B49]"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-store-icon lucide-store"
-                >
-                  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
-                  <path
-                    d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
-                  />
-                  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
-                </svg>
-                <p class="text-xs">ร้านค้าและจุดบริการ</p>
-              </div>
-
-              <div class="absolute bottom-0 z-2 p-4">
-                <p class="line-clamp-1 text-xl font-medium text-white">
-                  ห้างสรรพสินค้าแจ่มฟ้า ช็อปปิ้งมอลล์
-                </p>
-                <p class="line-clamp-1 text-base text-[#BFC2CD]">เมืองลำพูน</p>
               </div>
 
               <div
