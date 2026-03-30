@@ -8,6 +8,7 @@
             "https://s359.thaicdn.net/pagebuilder/faeb36e7-7f80-483a-baac-ab9f0130a50a.jpg"
         ],
         "category": {
+            "id": "temple",
             "label": "วัด",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-church-icon lucide-church'><path d='M10 9h4'/><path d='M12 7v5'/><path d='M14 21v-3a2 2 0 0 0-4 0v3'/><path d='m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9'/><path d='M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14'/></svg>"
         },
@@ -29,6 +30,7 @@
             "https://roijang.com/wp-content/uploads/2022/06/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%A0%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B9%89%E0%B8%B2-%E0%B8%A0%E0%B8%B9%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%B3-2.jpg"
         ],
         "category": {
+            "id": "attraction",
             "label": "แหล่งท่องเที่ยวทางประวัติศาสตร์",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-pickaxe-icon lucide-pickaxe'><path d='m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999'/><path d='M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024'/><path d='M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069'/><path d='M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z'/></svg>"
         },
@@ -50,6 +52,7 @@
             "https://roijang.com/wp-content/uploads/2022/06/%E0%B8%9E%E0%B8%B4%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%AB%E0%B8%AD%E0%B8%A2%E0%B8%AB%E0%B8%B4%E0%B8%99-150-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%B5-icosha-Shutterstock.com-1.jpg"
         ],
         "category": {
+            "id": "museum",
             "label": "พิพิธภัณฑ์",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-amphora-icon lucide-amphora'><path d='M10 2v5.632c0 .424-.272.795-.653.982A6 6 0 0 0 6 14c.006 4 3 7 5 8'/><path d='M10 5H8a2 2 0 0 0 0 4h.68'/><path d='M14 2v5.632c0 .424.272.795.652.982A6 6 0 0 1 18 14c0 4-3 7-5 8'/><path d='M14 5h2a2 2 0 0 1 0 4h-.68'/><path d='M18 22H6'/><path d='M9 2h6'/></svg>"
         },
@@ -71,6 +74,7 @@
             "https://roijang.com/wp-content/uploads/2022/06/%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B8%AA%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B9%80%E0%B8%A3%E0%B8%A8%E0%B8%A7%E0%B8%A3.jpg"
         ],
         "category": {
+            "id": "attraction",
             "label": "แหล่งท่องเที่ยวทางประวัติศาสตร์",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-pickaxe-icon lucide-pickaxe'><path d='m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999'/><path d='M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024'/><path d='M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069'/><path d='M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z'/></svg>"
         },
@@ -89,6 +93,7 @@
             "https://roijang.com/wp-content/uploads/2022/06/%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B9%80%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%93-Thanachet-Maviang-Shutterstock.com_.jpg"
         ],
         "category": {
+            "id": "attraction",
             "label": "แหล่งท่องเที่ยวทางประวัติศาสตร์",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-pickaxe-icon lucide-pickaxe'><path d='m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999'/><path d='M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024'/><path d='M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069'/><path d='M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z'/></svg>"
         },
@@ -110,6 +115,7 @@
             "https://roijang.com/wp-content/uploads/2022/06/279467315.jpg"
         ],
         "category": {
+            "id": "hotel",
             "label": "ที่พัก โรงแรม",
             "icon_url": "<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 4v16'/><path d='M2 8h18a2 2 0 0 1 2 2v10'/><path d='M2 17h20'/><path d='M6 8v9'/></svg>"
         },
@@ -131,6 +137,7 @@
             "https://www.tripgether.com/wp-content/uploads/2024/03/Klongpleng-22.jpg"
         ],
         "category": {
+            "id": "temple",
             "label": "วัด",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-church-icon lucide-church'><path d='M10 9h4'/><path d='M12 7v5'/><path d='M14 21v-3a2 2 0 0 0-4 0v3'/><path d='m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9'/><path d='M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14'/></svg>"
         },
@@ -149,6 +156,7 @@
             "https://cms.dmpcdn.com/travel/2021/10/17/cfce17b0-2f1d-11ec-be11-55582bfb6747_webp_original.jpg"
         ],
         "category": {
+            "id": "attraction",
             "label": "แหล่งท่องเที่ยวทางประวัติศาสตร์",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-pickaxe-icon lucide-pickaxe'><path d='m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999'/><path d='M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024'/><path d='M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069'/><path d='M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z'/></svg>"
         },
@@ -167,6 +175,7 @@
             "https://roijang.com/wp-content/uploads/2022/06/%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B9%80%E0%B8%92%E0%B9%88%E0%B8%B2%E0%B9%82%E0%B8%95%E0%B9%89-2.jpg"
         ],
         "category": {
+            "id": "attraction",
             "label": "แหล่งท่องเที่ยวทางประวัติศาสตร์",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-pickaxe-icon lucide-pickaxe'><path d='m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999'/><path d='M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024'/><path d='M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069'/><path d='M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z'/></svg>"
         },
@@ -185,6 +194,7 @@
             "https://cms.dmpcdn.com/travel/2021/12/23/8dd97c70-63af-11ec-926d-15625161706e_webp_original.jpg"
         ],
         "category": {
+            "id": "temple",
             "label": "วัด",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-church-icon lucide-church'><path d='M10 9h4'/><path d='M12 7v5'/><path d='M14 21v-3a2 2 0 0 0-4 0v3'/><path d='m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9'/><path d='M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14'/></svg>"
         },
@@ -206,6 +216,7 @@
             "https://tiewkan.com/upload/2023/05/09248b015.jpg"
         ],
         "category": {
+            "id": "attraction",
             "label": "แหล่งท่องเที่ยวทางประวัติศาสตร์",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-pickaxe-icon lucide-pickaxe'><path d='m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999'/><path d='M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024'/><path d='M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069'/><path d='M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z'/></svg>"
         },
@@ -227,6 +238,7 @@
             "https://esan108.com/wp-content/uploads/2016/02/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B8%AA%E0%B8%B8%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B8%84%E0%B8%B9%E0%B8%AB%E0%B8%B2-9.jpg"
         ],
         "category": {
+            "id": "temple",
             "label": "วัด",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-church-icon lucide-church'><path d='M10 9h4'/><path d='M12 7v5'/><path d='M14 21v-3a2 2 0 0 0-4 0v3'/><path d='m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9'/><path d='M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14'/></svg>"
         },
@@ -249,6 +261,7 @@
             "https://roijang.com/wp-content/uploads/2022/06/S__15417361.jpg"
         ],
         "category": {
+            "id": "cafe",
             "label": "คาเฟ่",
             "icon_url": "<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M17 8h1a4 4 0 1 1 0 8h-1'/><path d='M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z'/><line x1='6' y1='2' x2='6' y2='4'/><line x1='10' y1='2' x2='10' y2='4'/><line x1='14' y1='2' x2='14' y2='4'/></svg>"
         },
@@ -270,6 +283,7 @@
             "https://thailand.go.th/uploads/posts/the_post_1678814742.webp"
         ],
         "category": {
+            "id": "attraction",
             "label": "แหล่งท่องเที่ยวทางประวัติศาสตร์",
             "icon_url": "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-pickaxe-icon lucide-pickaxe'><path d='m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999'/><path d='M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024'/><path d='M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069'/><path d='M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z'/></svg>"
         },
@@ -288,6 +302,7 @@
             "https://roijang.com/wp-content/uploads/2022/06/1093980_15100411390036631964.jpg"
         ],
         "category": {
+            "id": "hotel",
             "label": "ที่พัก โรงแรม",
             "icon_url": "<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 4v16'/><path d='M2 8h18a2 2 0 0 1 2 2v10'/><path d='M2 17h20'/><path d='M6 8v9'/></svg>"
         },

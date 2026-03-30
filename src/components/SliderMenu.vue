@@ -15,6 +15,10 @@ const {
   scroll,
 } = useSliderMenu(scrollContainer);
 
+const emit = defineEmits<{
+  (e: "categoryId", id: string): void;
+}>();
+
 onMounted(() => {
   checkScroll();
   window.addEventListener("resize", checkScroll);
@@ -44,7 +48,7 @@ onUnmounted(() => {
       <button
         v-for="item in categories"
         :key="item.id"
-        @click="((activeCategory = item.id))"
+        @click="((activeCategory = item.id), emit('categoryId', item.id))"
         :class="[
           'transition-colos flex items-center gap-2 rounded-full border px-4 py-2 text-sm whitespace-nowrap',
           activeCategory === item.id

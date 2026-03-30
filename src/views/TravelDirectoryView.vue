@@ -1,10 +1,28 @@
 <script setup lang="ts">
+import { computed, ref } from "vue";
+
 // import components
 import Navbar from "../components/Navbar.vue";
 import Footer from "../components/Footer.vue";
 import SliderMenu from "../components/SliderMenu.vue";
 
+// impotrt type
+import type { TravelPlace } from "../types/TravelPlace";
+
+// import data
 import TravelData from "../assets/data/travel_data.json";
+
+const selectedCategoryId = ref<string>("all");
+
+const filteredTravelData = computed<TravelPlace[]>(() => {
+  if (selectedCategoryId.value === "all") {
+    return TravelData;
+  }
+
+  return TravelData.filter(
+    (item) => item.category.id === selectedCategoryId.value,
+  );
+});
 </script>
 
 <template>
@@ -55,13 +73,14 @@ import TravelData from "../assets/data/travel_data.json";
         </div>
 
         <div>
-          <SliderMenu />
+          <SliderMenu @category-id="(id) => (selectedCategoryId = id)" />
           <div
+            v-if="filteredTravelData.length !== 0"
             class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"
           >
             <a
               href="/"
-              v-for="item in TravelData"
+              v-for="item in filteredTravelData"
               :key="item.id"
               class="relative h-62.5 rounded-lg"
             >
@@ -95,6 +114,15 @@ import TravelData from "../assets/data/travel_data.json";
                 class="absolute bottom-0 h-[50%] w-full rounded-lg bg-linear-to-t from-black to-transparent"
               ></div>
             </a>
+          </div>
+          <div
+            v-else
+            class="flex h-[70vh] w-full flex-col items-center justify-center"
+          >
+            <img src="../../public/img/no-data/no-data.svg" alt="No Data" />
+            <p class="px-8 pt-6 pb-8 text-center text-sm text-[#788097]">
+              ไม่พบข้อมูล
+            </p>
           </div>
 
           <!-- มี items จำนวนมากกว่า 15 ชิ้น ถึงจะแสดง -->

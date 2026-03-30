@@ -4,6 +4,7 @@ export interface TravelPlace {
     description: string;
     images: string[];
     category: {
+        id:string;
         label: string;
         icon_url: string;
     };
