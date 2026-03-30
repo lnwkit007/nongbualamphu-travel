@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted, onUpdated } from "vue";
+import { ref, onMounted, onUnmounted } from "vue";
 
 // import composable
 import { useSliderMenu } from "../composable/useSliderMenu";
