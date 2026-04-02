@@ -1,0 +1,58 @@
+<script setup lang="ts">
+import { watch } from "vue";
+import { useOpenSidebarStore } from "../store/openSidebarStore";
+
+// import Store
+const SidebarStore = useOpenSidebarStore();
+
+const hiddenSidebar = () => {
+  SidebarStore.SwitchSidebar();
+};
+
+watch(
+  () => SidebarStore.isOpenSidebar,
+  (isOpen) => {
+    if (isOpen) {
+      document.body.classList.add("overflow-y-hidden");
+    } else {
+      document.body.classList.remove("overflow-y-hidden");
+    }
+  },
+);
+</script>
+
+<template>
+  <aside
+    :class="[
+      'fixed top-0 z-2001 h-screen w-full bg-white',
+      'transition-transform duration-300 ease-in-out',
+      SidebarStore.isOpenSidebar ? 'translate-x-0' : 'translate-x-full',
+    ]"
+  >
+    <div class="flex justify-between border-b border-[#e5e7eb] ps-4">
+      <a href="/">
+        <img
+          src="/img/logo-nongbualamphu.png"
+          alt="logo nongbualamphu"
+          class="w-15"
+        />
+      </a>
+
+      <button class="flex items-center px-4 py-3" @click="hiddenSidebar">
+        <i class="pi pi-times pt-0.5 text-2xl text-slate-800"></i>
+      </button>
+    </div>
+
+    <div>
+      <a href="/" class="block border-b border-[#e5e7eb] px-4 py-5">
+        <p class="text-base text-[#072b49]">หน้าหลัก</p>
+      </a>
+      <a href="/" class="block border-b border-[#e5e7eb] px-4 py-5">
+        <p class="text-base text-[#072b49]">สถานที่เที่ยวหนองบัวลำภู</p>
+      </a>
+      <a href="/" class="block border-b border-[#e5e7eb] px-4 py-5">
+        <p class="text-base text-[#072b49]">ข่าวสาร</p>
+      </a>
+    </div>
+  </aside>
+</template>

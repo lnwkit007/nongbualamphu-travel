@@ -5,6 +5,14 @@ import { onMounted, onUnmounted } from "vue";
 import { useNavbarHidden } from "../composable/useNavbarHidden";
 const { isNavbarHidden, handleScroll } = useNavbarHidden();
 
+// import store
+import { useOpenSidebarStore } from "../store/openSidebarStore";
+const SidebarStore = useOpenSidebarStore();
+
+const openSidebar = () => {
+  SidebarStore.SwitchSidebar();
+};
+
 onMounted(() => {
   window.addEventListener("scroll", handleScroll);
 });
@@ -47,7 +55,7 @@ onUnmounted(() => {
         </li>
       </ul>
 
-      <button class="block md:hidden">
+      <button class="block md:hidden" @click="openSidebar">
         <i class="pi pi-bars pt-0.5 text-2xl text-slate-800"></i>
       </button>
     </div>
