@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import TravelDirectoryView from "./views/TravelDirectoryView.vue";
+// import router
+import { RouterView } from "vue-router";
 
 // import components
 import Navbar from "./components/Navbar.vue";
@@ -11,7 +12,7 @@ import Footer from "./components/Footer.vue";
   <Navbar />
 
   <main>
-    <TravelDirectoryView />
+    <RouterView />
   </main>
 
   <Sidebar />

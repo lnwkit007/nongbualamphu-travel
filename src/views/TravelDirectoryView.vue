@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
+import { RouterLink } from "vue-router";
 
 // import components
 import SliderMenu from "../components/SliderMenu.vue";
@@ -71,8 +72,8 @@ const filteredTravelData = computed<TravelPlace[]>(() => {
           v-if="filteredTravelData.length !== 0"
           class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"
         >
-          <a
-            href="/"
+          <RouterLink
+            to="/"
             v-for="item in filteredTravelData"
             :key="item.id"
             class="relative h-62.5 rounded-lg"
@@ -106,7 +107,7 @@ const filteredTravelData = computed<TravelPlace[]>(() => {
             <div
               class="absolute bottom-0 h-[50%] w-full rounded-lg bg-linear-to-t from-black to-transparent"
             ></div>
-          </a>
+          </RouterLink>
         </div>
         <div
           v-else

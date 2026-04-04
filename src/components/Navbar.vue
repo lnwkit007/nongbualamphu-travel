@@ -33,25 +33,29 @@ onUnmounted(() => {
     <div
       class="mx-auto flex w-full items-center justify-between px-4 sm:px-8 lg:w-5xl xl:px-0"
     >
-      <a href="/">
+      <RouterLink to="/">
         <img
           src="/img/logo-nongbualamphu.png"
           alt="logo nongbualamphu"
           class="w-15 sm:w-17 md:w-21.25"
         />
-      </a>
+      </RouterLink>
 
       <ul class="hidden gap-5 md:flex lg:gap-10">
         <li>
-          <a href="/" class="text-base hover:border-b">หน้าหลัก</a>
-        </li>
-        <li>
-          <a href="/" class="text-base hover:border-b"
-            >สถานที่เที่ยวหนองบัวลำภู</a
+          <RouterLink to="/" class="text-base hover:border-b"
+            >หน้าหลัก</RouterLink
           >
         </li>
         <li>
-          <a href="/" class="text-base hover:border-b">ข่าวสาร</a>
+          <RouterLink to="/" class="text-base hover:border-b"
+            >สถานที่เที่ยวหนองบัวลำภู</RouterLink
+          >
+        </li>
+        <li>
+          <RouterLink to="/" class="text-base hover:border-b"
+            >ข่าวสาร</RouterLink
+          >
         </li>
       </ul>
 

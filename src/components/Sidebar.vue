@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { watch } from "vue";
-import { useOpenSidebarStore } from "../store/openSidebarStore";
-
+import { RouterLink } from "vue-router";
 // import Store
+import { useOpenSidebarStore } from "../store/openSidebarStore";
 const SidebarStore = useOpenSidebarStore();
 
 const hiddenSidebar = () => {
@@ -44,15 +44,24 @@ watch(
     </div>
 
     <div>
-      <a href="/" class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8">
+      <RouterLink
+        to="/"
+        class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8"
+      >
         <p class="text-base text-[#072b49]">หน้าหลัก</p>
-      </a>
-      <a href="/" class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8">
+      </RouterLink>
+      <RouterLink
+        to="/"
+        class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8"
+      >
         <p class="text-base text-[#072b49]">สถานที่เที่ยวหนองบัวลำภู</p>
-      </a>
-      <a href="/" class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8">
+      </RouterLink>
+      <RouterLink
+        to="/"
+        class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8"
+      >
         <p class="text-base text-[#072b49]">ข่าวสาร</p>
-      </a>
+      </RouterLink>
     </div>
   </aside>
 </template>

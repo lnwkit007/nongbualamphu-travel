@@ -1,3 +1,6 @@
+<script setup lang="ts">
+import { RouterLink } from 'vue-router';
+</script>
 <template>
   <footer class="bg-[#C62761]">
     <div
@@ -19,11 +22,11 @@
 
           <ul class="flex gap-2">
             <li>
-              <a href="/" class="hover:border-b">สถานที่เที่ยวหนองบัวลำภู</a>
+              <RouterLink to="/" class="hover:border-b">สถานที่เที่ยวหนองบัวลำภู</RouterLink>
             </li>
             <span>|</span>
             <li>
-              <a href="/" class="hover:border-b">ข่าวสาร</a>
+              <RouterLink to="/" class="hover:border-b">ข่าวสาร</RouterLink>
             </li>
           </ul>
         </div>
