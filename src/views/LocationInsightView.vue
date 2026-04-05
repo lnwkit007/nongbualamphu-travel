@@ -2,20 +2,17 @@
 import { computed } from "vue";
 import TravelData from "../assets/data/travel_data.json";
 
-interface Props {
+const props = defineProps<{
   id: string;
-}
-const props = defineProps<Props>();
+}>();
 
-const selectId = props.id;
-
-const selectData = computed(() => {
-  return TravelData.filter((item) => item.id === selectId);
+const travelDetail = computed(() => {
+  return TravelData.filter((item) => item.id === props.id);
 });
 </script>
 
 <template>
-  <div v-for="item in selectData" class="bg-[#e5e7eb]">
+  <div v-for="item in travelDetail" class="bg-[#e5e7eb]">
     <div
       class="mx-auto flex w-full items-center gap-2 px-4 py-2.5 whitespace-nowrap sm:px-8 lg:w-5xl xl:px-0"
     >
