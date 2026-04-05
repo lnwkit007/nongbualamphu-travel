@@ -48,7 +48,7 @@ onUnmounted(() => {
           >
         </li>
         <li>
-          <RouterLink to="/" class="text-base hover:border-b"
+          <RouterLink to="/travel-directory" class="text-base hover:border-b"
             >สถานที่เที่ยวหนองบัวลำภู</RouterLink
           >
         </li>

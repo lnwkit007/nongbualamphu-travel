@@ -11,7 +11,7 @@ import Footer from "./components/Footer.vue";
 <template>
   <Navbar />
 
-  <main>
+  <main class="min-h-screen pt-15 sm:pt-17 md:pt-21.25">
     <RouterView />
   </main>
 

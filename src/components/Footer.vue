@@ -22,7 +22,7 @@ import { RouterLink } from 'vue-router';
 
           <ul class="flex gap-2">
             <li>
-              <RouterLink to="/" class="hover:border-b">สถานที่เที่ยวหนองบัวลำภู</RouterLink>
+              <RouterLink to="/travel-directory" class="hover:border-b">สถานที่เที่ยวหนองบัวลำภู</RouterLink>
             </li>
             <span>|</span>
             <li>
