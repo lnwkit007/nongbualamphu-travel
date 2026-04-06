@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { watch } from "vue";
 import { RouterLink } from "vue-router";
+
 // import Store
 import { useOpenSidebarStore } from "../store/openSidebarStore";
 const SidebarStore = useOpenSidebarStore();
@@ -51,7 +52,7 @@ watch(
         <p class="text-base text-[#072b49]">หน้าหลัก</p>
       </RouterLink>
       <RouterLink
-        to="/"
+        to="/travel-directory"
         class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8"
       >
         <p class="text-base text-[#072b49]">สถานที่เที่ยวหนองบัวลำภู</p>

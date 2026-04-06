@@ -11,7 +11,7 @@ const props = defineProps<{
   item: {
     name: string;
     images: string[];
-  };    
+  };
 }>();
 </script>
 
@@ -23,13 +23,13 @@ const props = defineProps<{
     :mousewheel="true"
     :keyboard="true"
     :modules="modules"
-    class="mySwiper"
+    class="mySwiper h-full w-full md:rounded-2xl"
   >
     <swiper-slide v-for="image in props.item.images">
       <img
         :src="image"
         :alt="props.item.name"
-        class="h-full w-full object-cover"
+        class="object-cover h-117 w-full lg:w-156"
       />
     </swiper-slide>
   </swiper>

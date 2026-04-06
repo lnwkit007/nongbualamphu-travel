@@ -30,30 +30,58 @@ const travelDetail = computed(() => {
       </div>
     </div>
 
-    <div class="flex">
-      <div>
-        <div class="flex items-center">
-          <span v-html="item.category.icon_url" />
-          <p>{{ item.category.label }}</p>
-        </div>
-        <h1>{{ item.name }}</h1>
-        <p>{{ item.location.district }}</p>
+    <div class="bg-[#C62D61]">
+      <div class="mx-auto sm:max-w-200 md:max-w-5xl md:px-6 md:py-10">
+        <div
+          class="flex flex-col-reverse items-center gap-8 md:items-end lg:flex-row lg:gap-10"
+        >
+          <div
+            :class="[
+              'flex flex-col gap-6 lg:w-1/3',
+              item.opening_hours?.display_text ? '' : 'mb-6',
+            ]"
+          >
+            <div>
+              <div class="flex">
+                <div
+                  class="flex items-center gap-2 rounded-full bg-white px-3 py-1.5 text-sm text-[#C62D61]"
+                >
+                  <span v-html="item.category.icon_url" />
+                  <p>{{ item.category.label }}</p>
+                </div>
+              </div>
 
-        <p>{{ item.description }}</p>
-        <div class="flex items-center">
-          <i class="pi pi-clock"></i>
-          <p>{{ item.opening_hours?.display_text }}</p>
-        </div>
+              <h1 class="mt-3 text-4xl font-medium text-white">
+                {{ item.name }}
+              </h1>
+              <p class="text-[#e1e1e1]">{{ item.location.district }}</p>
+            </div>
 
-        <div>
-          <a :href="item.location.google_maps_url">
-            <i class="pi pi-map"></i>
-            ดูแผนที่
-          </a>
+            <p class="line-clamp-5 text-[#e1e1e1]">{{ item.description }}</p>
+
+            <div
+              class="flex items-center gap-2 text-white"
+              v-if="item.opening_hours?.display_text"
+            >
+              <i class="pi pi-clock"></i>
+              <p>เปิดบริการ{{ item.opening_hours?.display_text }}</p>
+            </div>
+
+            <div class="flex border text-[#C62D61]">
+              <a
+                :href="item.location.google_maps_url"
+                target="_blank"
+                class="flex items-center gap-2 rounded-full bg-white px-6 py-2"
+              >
+                <i class="pi pi-map"></i>
+                ดูแผนที่
+              </a>
+            </div>
+          </div>
+
+          <SliderImage :item="item" class="lg:w-2/3" />
         </div>
       </div>
-
-      <SliderImage :item="item" />
     </div>
   </section>
 </template>
