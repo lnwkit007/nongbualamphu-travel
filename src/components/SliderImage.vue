@@ -29,7 +29,7 @@ const props = defineProps<{
       <img
         :src="image"
         :alt="props.item.name"
-        class="object-cover h-117 w-full lg:w-156"
+        class="h-117 w-full object-cover lg:w-156"
       />
     </swiper-slide>
   </swiper>
@@ -40,4 +40,36 @@ const props = defineProps<{
 @import "swiper/css";
 @import "swiper/css/navigation";
 @import "swiper/css/pagination";
+
+.swiper-button-prev {
+  display: flex;
+  padding-top: 8px;
+  padding-right: 2px;
+  padding-bottom: 8px;
+  background-color: #c62d60b7;
+  border-radius: 999px;
+
+  svg {
+    width: 12px;
+    color: white;
+  }
+}
+
+.swiper-button-next {
+  display: flex;
+  padding-top: 8px;
+  padding-left: 2px;
+  padding-bottom: 8px;
+  background-color: #c62d60b7;
+  border-radius: 999px;
+
+  svg {
+    width: 12px;
+    color: white;
+  }
+}
+
+.swiper-pagination-bullet-active {
+  background-color: orange;
+}
 </style>
