@@ -22,22 +22,24 @@ const travelDetail = computed(() => {
       <div
         class="mx-auto flex w-full items-center gap-2 px-4 py-2.5 whitespace-nowrap sm:px-8 lg:w-5xl xl:px-0"
       >
-        <p class="text-sm">หน้าแรก</p>
+        <router-link to="/" class="text-sm">หน้าแรก</router-link>
         <p class="text-sm">/</p>
-        <p class="text-sm">สถานที่เที่ยวหนองบัวลำภู</p>
+        <router-link to="/travel-directory" class="text-sm">
+          สถานที่เที่ยวหนองบัวลำภู
+        </router-link>
         <p class="text-sm text-[#798097]">/</p>
         <p class="truncate text-sm text-[#798097]">{{ item.name }}</p>
       </div>
     </div>
 
     <div class="bg-[#C62D61]">
-      <div class="mx-auto sm:max-w-200 md:max-w-5xl md:px-6 md:py-10">
+      <div class="mx-auto pb-8 sm:max-w-200 md:max-w-5xl md:px-6 md:py-10">
         <div
           class="flex flex-col-reverse items-center gap-8 md:items-end lg:flex-row lg:gap-10"
         >
           <div
             :class="[
-              'flex flex-col gap-6 lg:w-1/3',
+              'flex flex-col gap-6 px-4 lg:w-1/3 lg:px-0',
               item.opening_hours?.display_text ? '' : 'mb-6',
             ]"
           >
@@ -71,7 +73,7 @@ const travelDetail = computed(() => {
               <a
                 :href="item.location.google_maps_url"
                 target="_blank"
-                class="flex items-center gap-2 rounded-full bg-white px-6 py-2"
+                class="flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-2 lg:w-auto"
               >
                 <i class="pi pi-map"></i>
                 ดูแผนที่

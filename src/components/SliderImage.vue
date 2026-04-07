@@ -25,11 +25,11 @@ const props = defineProps<{
     :modules="modules"
     class="mySwiper h-full w-full md:rounded-2xl"
   >
-    <swiper-slide v-for="image in props.item.images">
+    <swiper-slide v-for="image in props.item.images" class="h-screen w-full">
       <img
         :src="image"
         :alt="props.item.name"
-        class="h-117 w-full object-cover lg:w-156"
+        class="aspect-4/3 h-full w-full object-cover"
       />
     </swiper-slide>
   </swiper>

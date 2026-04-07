@@ -43,19 +43,31 @@ onUnmounted(() => {
 
       <ul class="hidden gap-5 md:flex lg:gap-10">
         <li>
-          <RouterLink to="/" class="text-base hover:border-b"
-            >หน้าหลัก</RouterLink
+          <RouterLink
+            to="/"
+            class="text-base hover:border-b"
+            active-class="border-b"
           >
+            หน้าหลัก
+          </RouterLink>
         </li>
         <li>
-          <RouterLink to="/travel-directory" class="text-base hover:border-b"
-            >สถานที่เที่ยวหนองบัวลำภู</RouterLink
+          <RouterLink
+            to="/travel-directory"
+            class="text-base hover:border-b"
+            active-class="border-b"
           >
+            สถานที่เที่ยวหนองบัวลำภู
+          </RouterLink>
         </li>
         <li>
-          <RouterLink to="/" class="text-base hover:border-b"
-            >ข่าวสาร</RouterLink
+          <RouterLink
+            to="/News"
+            class="text-base hover:border-b"
+            active-class="border-b"
           >
+            ข่าวสาร
+          </RouterLink>
         </li>
       </ul>
 
