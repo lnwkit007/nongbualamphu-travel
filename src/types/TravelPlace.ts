@@ -12,6 +12,8 @@ export interface TravelPlace {
         address: string;
         district: string;
         google_maps_url: string;
+        Latitude: number;
+        Longitude: number;
     };
     opening_hours?: {
         display_text: string;

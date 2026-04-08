@@ -6,6 +6,7 @@ import TravelData from "../assets/data/travel_data.json";
 
 // import components
 import SliderImage from "../components/SliderImage.vue";
+import MapLocation from "../components/MapLocation.vue";
 
 const props = defineProps<{
   id: string;
@@ -85,5 +86,7 @@ const travelDetail = computed(() => {
         </div>
       </div>
     </div>
+
+    <MapLocation :item="item" />
   </section>
 </template>

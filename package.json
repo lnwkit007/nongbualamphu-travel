@@ -10,6 +10,8 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.2",
+    "@vue-leaflet/vue-leaflet": "^0.10.1",
+    "leaflet": "^1.9.4",
     "pinia": "^3.0.4",
     "primeicons": "^7.0.0",
     "swiper": "^12.1.3",

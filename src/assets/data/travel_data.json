@@ -15,7 +15,9 @@
         "location": {
             "address": "หมู่ที่ 2 บ้านผาเจาะ ตำบลเทพคีรี อำเภอนาวัง จังหวัดหนองบัวลำภู",
             "district": "อำเภอนาวัง",
-            "google_maps_url": "https://goo.gl/maps/w9zBg3PeVmXVNSRd7"
+            "google_maps_url": "https://goo.gl/maps/w9zBg3PeVmXVNSRd7",
+            "Latitude": 17.313783197112475,
+            "Longitude": 102.11800536323857
         },
         "opening_hours": {
             "display_text": "ทุกวัน 05:00 – 18:00 น."
@@ -37,7 +39,9 @@
         "location": {
             "address": "บ้านท่าศิลา ตำบลบ้านค้อ อำเภอโนนสัง จังหวัดหนองบัวลำภู",
             "district": "อำเภอโนนสัง",
-            "google_maps_url": "https://goo.gl/maps/RuSzsTGYFAjmqxGW6"
+            "google_maps_url": "https://goo.gl/maps/RuSzsTGYFAjmqxGW6",
+            "Latitude": 16.811560048421626,
+            "Longitude": 102.61140512772958
         },
         "opening_hours": {
             "display_text": "ทุกวัน 08:30 – 16:00 น."
@@ -59,7 +63,9 @@
         "location": {
             "address": "ตำบลโนนทัน อำเภอเมืองหนองบัวลำภู จังหวัดหนองบัวลำภู",
             "district": "อำเภอเมืองหนองบัวลำภู",
-            "google_maps_url": "https://goo.gl/maps/rnCytLSwhSa1bPnd7"
+            "google_maps_url": "https://goo.gl/maps/rnCytLSwhSa1bPnd7",
+            "Latitude": 17.244249231543723,
+            "Longitude": 102.51348334232807
         },
         "opening_hours": {
             "display_text": "ทุกวัน 08:30 – 16:30 น."
@@ -81,7 +87,9 @@
         "location": {
             "address": "ตำบลหนองบัว อำเภอเมืองหนองบัวลำภู จังหวัดหนองบัวลำภู",
             "district": "อำเภอเมืองหนองบัวลำภู",
-            "google_maps_url": "https://goo.gl/maps/gu6XWuMUAH5yvM8Z9"
+            "google_maps_url": "https://goo.gl/maps/gu6XWuMUAH5yvM8Z9",
+            "Latitude": 17.20510657749124,
+            "Longitude": 102.44258280384693
         }
     },
     {
@@ -100,7 +108,9 @@
         "location": {
             "address": "บ้านผาอินทร์แปลง ตำบลวังทอง อำเภอนาวัง จังหวัดนองบัวลำภู",
             "district": "อำเภอนาวัง",
-            "google_maps_url": "https://goo.gl/maps/TPQEiUNis2Bzsi6T7"
+            "google_maps_url": "https://goo.gl/maps/TPQEiUNis2Bzsi6T7",
+            "Latitude": 17.345327124805944, 
+            "Longitude": 102.01863041584947
         },
         "opening_hours": {
             "display_text": "ทุกวัน 08:30 – 16:30 น."
@@ -122,7 +132,9 @@
         "location": {
             "address": "หมู่ 9 บ้านหาดสวรรค์ อำเภอเมืองหนองบัวลำภู จังหวัดหนองบัวลำภู",
             "district": "อำเภอเมืองหนองบัวลำภู",
-            "google_maps_url": "https://goo.gl/maps/38cp9VpAz13MeYSp6"
+            "google_maps_url": "https://goo.gl/maps/38cp9VpAz13MeYSp6",
+            "Latitude": 17.191941462261042,
+            "Longitude": 102.4504636176283
         },
         "opening_hours": {
             "display_text": "ทุกวัน 05:00 – 23:30 น."
@@ -144,7 +156,9 @@
         "location": {
             "address": "ตำบลโนนทัน อำเภอเมือง จังหวัดหนองบัวลำภู",
             "district": "อำเภอเมืองหนองบัวลำภู",
-            "google_maps_url": "https://goo.gl/maps/KZJAnFHxby53WMg4A"
+            "google_maps_url": "https://goo.gl/maps/KZJAnFHxby53WMg4A",
+            "Latitude": 17.230504741203568, 
+            "Longitude": 102.53134990452001
         }
     },
     {
@@ -163,7 +177,9 @@
         "location": {
             "address": "ตำบลวังทอง อำเภอนาวัง จังหวัดหนองบัวลำภู",
             "district": "อำเภอนาวัง",
-            "google_maps_url": "https://goo.gl/maps/HeSs1em3S5mcNknGA"
+            "google_maps_url": "https://goo.gl/maps/HeSs1em3S5mcNknGA",
+            "Latitude": 17.306813104414694, 
+            "Longitude": 102.0416561644035
         }
     },
     {
@@ -182,7 +198,9 @@
         "location": {
             "address": "ตำบลลำภู อำเภอเมืองหนองบัวลำภู จังหวัดหนองบัวลำภู",
             "district": "ตำบลลำภู",
-            "google_maps_url": "https://goo.gl/maps/D7Qr4aX2Jedjvk1BA"
+            "google_maps_url": "https://goo.gl/maps/D7Qr4aX2Jedjvk1BA",
+            "Latitude": 17.22950760077017, 
+            "Longitude": 102.46235055781712
         }
     },
     {
@@ -201,7 +219,9 @@
         "location": {
             "address": "ตำบลหนองบัวใต้ อำเภอศรีบุญเรือง จังหวัดหนองบัวลำภู",
             "district": "อำเภอศรีบุญเรือง",
-            "google_maps_url": "https://goo.gl/maps/ECWkVxrM4QbmMBZe6"
+            "google_maps_url": "https://goo.gl/maps/ECWkVxrM4QbmMBZe6",
+            "Latitude": 16.920638802022022, 
+            "Longitude": 102.36843989497028
         },
         "opening_hours": {
             "display_text": "ทุกวัน 06:00 – 17:30 น."
@@ -223,7 +243,9 @@
         "location": {
             "address": "วนอุทยานบัวบาน ตำบลหนองบัว อำเภอเมืองหนองบัวลำภู จังหวัดหนองบัวลำภู",
             "district": "อำเภอเมืองหนองบัวลำภู",
-            "google_maps_url": "https://goo.gl/maps/UHCbSBsCJqgeM1Z66"
+            "google_maps_url": "https://goo.gl/maps/UHCbSBsCJqgeM1Z66",
+            "Latitude": 17.208349392199523, 
+            "Longitude": 102.46831833862464
         },
         "opening_hours": {
             "display_text": "ทุกวัน 08:00 – 16:30 น."
@@ -245,7 +267,9 @@
         "location": {
             "address": "ตำบลนาสี อำเภอสุวรรณคูหา จังหวัดหนองบัวลำภู",
             "district": "อำเภอสุวรรณคูหา",
-            "google_maps_url": "https://goo.gl/maps/jE8aJjtpURN67WyW9"
+            "google_maps_url": "https://goo.gl/maps/jE8aJjtpURN67WyW9",
+            "Latitude": 17.608438665213246, 
+            "Longitude": 102.2828184074069
         },
         "opening_hours": {
             "display_text": "ทุกวัน 09:00 – 17:00 น."
@@ -268,7 +292,9 @@
         "location": {
             "address": "อำเภอเมืองหนองบัวลำภู จังหวัดหนองบัวลำภู",
             "district": "อำเภอเมืองหนองบัวลำภู",
-            "google_maps_url": "https://goo.gl/maps/vX3rLQ4ap1qvd5pZ9"
+            "google_maps_url": "https://goo.gl/maps/vX3rLQ4ap1qvd5pZ9",
+            "Latitude": 17.269605253209985, 
+            "Longitude": 102.53504768465618
         },
         "opening_hours": {
             "display_text": "เสาร์ – อาทิตย์ 09:00 – 17:30 น."
@@ -290,7 +316,9 @@
         "location": {
             "address": "ตำบลบ้านค้อ อำเภอโนนสัง จังหวัดหนองบัวลำภู",
             "district": "อำเภอโนนสัง",
-            "google_maps_url": "https://goo.gl/maps/9VBwNvqz9gZsKNw66"
+            "google_maps_url": "https://goo.gl/maps/9VBwNvqz9gZsKNw66",
+            "Latitude": 16.80139670250776, 
+            "Longitude": 102.61341762328078
         }
     },
     {
@@ -309,7 +337,9 @@
         "location": {
             "address": "ตำบลหนองบัว อำเภอเมืองหนองบัวลำภู จังหวัดหนองบัวลำภู",
             "district": "อำเภอเมืองหนองบัวลำภู",
-            "google_maps_url": "https://goo.gl/maps/VDWwaUAGcRkgwrW37"
+            "google_maps_url": "https://goo.gl/maps/VDWwaUAGcRkgwrW37",
+            "Latitude": 17.193404439615872, 
+            "Longitude": 102.44980826931231
         }
     }
 ]
