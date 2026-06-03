@@ -62,7 +62,7 @@ onUnmounted(() => {
         </li>
         <li>
           <RouterLink
-            to="/"
+            to=""
             class="text-base hover:border-b"
             active-class="border-b"
           >
