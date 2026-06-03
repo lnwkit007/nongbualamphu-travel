@@ -4,6 +4,7 @@ import { createRouter, createWebHistory } from "vue-router";
 import HomeView from "../views/HomeView.vue";
 import TravelDirectoryView from "../views/TravelDirectoryView.vue";
 import LocationInsightView from "../views/LocationInsightView.vue";
+import NewsView from "../views/NewsView.vue";
 
 
 const router = createRouter({
@@ -21,6 +22,10 @@ const router = createRouter({
             path: '/travel-directory/:id',
             component: LocationInsightView,
             props: true,
+        },
+        {
+            path: '/news',
+            component: NewsView,
         }
     ],
 });
