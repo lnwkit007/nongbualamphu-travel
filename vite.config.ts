@@ -10,6 +10,8 @@ export default defineConfig({
     port: 5173,
     watch: {
       usePolling: true,
-    }
+    },
+    // connect cloudflare
+    // allowedHosts: ['webtest.130169.xyz']
   }
 })
