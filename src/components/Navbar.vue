@@ -42,7 +42,7 @@ onUnmounted(() => {
       </RouterLink>
 
       <ul class="hidden gap-5 md:flex lg:gap-10">
-        <li>
+        <!-- <li>
           <RouterLink
             to="/"
             class="text-base hover:border-b"
@@ -50,17 +50,17 @@ onUnmounted(() => {
           >
             หน้าหลัก
           </RouterLink>
-        </li>
+        </li> -->
         <li>
           <RouterLink
-            to="/travel-directory"
+            to="/"
             class="text-base hover:border-b"
             active-class="border-b"
           >
             สถานที่เที่ยวหนองบัวลำภู
           </RouterLink>
         </li>
-        <li>
+        <!-- <li>
           <RouterLink
             to="/news"
             class="text-base hover:border-b"
@@ -68,7 +68,7 @@ onUnmounted(() => {
           >
             ข่าวสาร
           </RouterLink>
-        </li>
+        </li> -->
       </ul>
 
       <button class="block md:hidden" @click="openSidebar">

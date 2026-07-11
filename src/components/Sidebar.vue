@@ -45,24 +45,24 @@ watch(
     </div>
 
     <div>
-      <RouterLink
+      <!-- <RouterLink
         to="/"
         class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8"
       >
         <p class="text-base text-[#072b49]">หน้าหลัก</p>
-      </RouterLink>
-      <RouterLink
-        to="/travel-directory"
-        class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8"
-      >
-        <p class="text-base text-[#072b49]">สถานที่เที่ยวหนองบัวลำภู</p>
-      </RouterLink>
+      </RouterLink> -->
       <RouterLink
         to="/"
         class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8"
       >
-        <p class="text-base text-[#072b49]">ข่าวสาร</p>
+        <p class="text-base text-[#072b49]">สถานที่เที่ยวหนองบัวลำภู</p>
       </RouterLink>
+      <!-- <RouterLink
+        to="/"
+        class="block border-b border-[#e5e7eb] px-4 py-5 sm:px-8"
+      >
+        <p class="text-base text-[#072b49]">ข่าวสาร</p>
+      </RouterLink> -->
     </div>
   </aside>
 </template>

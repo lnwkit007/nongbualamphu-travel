@@ -14,13 +14,13 @@ import { RouterLink } from 'vue-router';
 
       <div class="flex flex-col gap-10 md:flex-row">
         <div class="flex flex-col justify-between">
-          <p class="">
+          <p>
             จัดเต็มเส้นทางท่องเที่ยวในหนองบัวลำภู
             พร้อมเส้นทางแนะนำเพื่อการเดินทางที่ราบรื่น
             และสร้างความทรงจำสุดประทับใจที่ไม่มีวันลืม
           </p>
 
-          <ul class="flex gap-2">
+          <!-- <ul class="flex gap-2">
             <li>
               <RouterLink to="/travel-directory" class="hover:border-b">สถานที่เที่ยวหนองบัวลำภู</RouterLink>
             </li>
@@ -28,7 +28,7 @@ import { RouterLink } from 'vue-router';
             <li>
               <RouterLink to="/" class="hover:border-b">ข่าวสาร</RouterLink>
             </li>
-          </ul>
+          </ul> -->
         </div>
 
         <div class="flex flex-col gap-1">

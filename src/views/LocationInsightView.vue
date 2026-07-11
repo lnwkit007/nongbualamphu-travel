@@ -25,7 +25,7 @@ const travelDetail = computed(() => {
       >
         <router-link to="/" class="text-sm">หน้าแรก</router-link>
         <p class="text-sm">/</p>
-        <router-link to="/travel-directory" class="text-sm">
+        <router-link to="/" class="text-sm">
           สถานที่เที่ยวหนองบัวลำภู
         </router-link>
         <p class="text-sm text-[#798097]">/</p>
